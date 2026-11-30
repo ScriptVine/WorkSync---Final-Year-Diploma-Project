@@ -90,7 +90,7 @@ Testing covered core application functionality, timetable management and selecte
 
 ### 🎥 Application Demonstration
 
-Application demonstration video coming soon.
+[Watch the WorkSync Application Demo](https://youtube.com/shorts/rK6tL8liVp0)
 
 ### 📊 Presentation Slides
 
