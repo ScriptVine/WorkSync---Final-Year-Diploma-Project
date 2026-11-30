@@ -9,7 +9,7 @@ The goal was to simplify attendance management and provide lecturers with better
 
 ## 📱 Application Preview
 
-![WorkSync Application](screenshots/preview.png)
+Application screenshots coming soon.
 
 ## 💡 What It Does
 
@@ -90,21 +90,21 @@ Testing covered core application functionality, timetable management and selecte
 
 ### 🎥 Application Demonstration
 
-[Watch the Application Demo](INSERT_YOUTUBE_LINK_HERE)
+Application demonstration video coming soon.
 
 ### 📊 Presentation Slides
 
-[View Presentation Slides](documents/WorkSync-Presentation.pdf)
+[View Presentation Slides](WorkSync%20Presentation.pdf)
 
 ### 💻 Source Code
 
-[View Application Source Code](source-code/)
+Source code coming soon.
 
 ### 🎨 Project Poster
 
-![WorkSync Project Poster](documents/WorkSync-Poster.png)
+![WorkSync Project Poster](WorkSync-poster.png)
 
-[View Full Poster](documents/WorkSync-Poster.png)
+[View Full Poster](WorkSync-poster.png)
 
 ## 🚀 Future Improvements
 
@@ -141,3 +141,4 @@ Through this project, I gained practical experience in:
 ---
 
 Developed as an academic project and a foundation for future development.
+
