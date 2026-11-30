@@ -98,7 +98,7 @@ Application demonstration video coming soon.
 
 ### 💻 Source Code
 
-Source code coming soon.
+[Download WorkSync Source Code (ZIP)](https://drive.google.com/file/d/1ZFkByXsEJ0iOcvpXvcAxKSLQnqBZV1kW/view?usp=sharing)
 
 ### 🎨 Project Poster
 
