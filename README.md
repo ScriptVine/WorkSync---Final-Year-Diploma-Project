@@ -7,10 +7,6 @@ The application combines lecturer attendance tracking, location verification, wo
 
 The goal was to simplify attendance management and provide lecturers with better visibility of their working hours and teaching schedules.
 
-## 📱 Application Preview
-
-Application screenshots coming soon.
-
 ## 💡 What It Does
 
 WorkSync allows lecturers to clock in and out, track their working hours and manage their teaching schedules.
